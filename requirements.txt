@@ -1,0 +1,7 @@
+nltk
+spacy
+transformers
+pandas
+numpy
+matplotlib
+jupyter
